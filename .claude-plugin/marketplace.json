@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "lean-senior",
+  "description": "A coding skill for AI agents: small changes that are complete, readable and safe.",
+  "owner": {
+    "name": "KadrioS",
+    "url": "https://github.com/KadrioS"
+  },
+  "plugins": [
+    {
+      "name": "lean-senior",
+      "description": "Reuse first, scope vague requests to the core job, change code in place, never cut validation or hot-path cost.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

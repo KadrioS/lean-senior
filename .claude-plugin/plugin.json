@@ -1,0 +1,10 @@
+{
+  "name": "lean-senior",
+  "version": "1.0.0",
+  "description": "The least new code a reader understands at first glance: reuse first, scope vague requests to the core job, change code in place, never cut validation or hot-path cost.",
+  "author": {
+    "name": "KadrioS",
+    "url": "https://github.com/KadrioS"
+  },
+  "license": "MIT"
+}
